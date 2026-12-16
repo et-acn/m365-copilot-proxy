@@ -176,7 +176,8 @@ def _find_m365_page(tabs: list[dict]) -> dict | None:
             tab
             for tab in tabs
             if tab.get("type") == "page"
-            and tab.get("url", "").startswith("https://copilot.cloud.microsoft/")
+            and (tab.get("url", "").startswith("https://m365.cloud.microsoft/")
+                 or tab.get("url", "").startswith("https://copilot.cloud.microsoft/"))
         ),
         None,
     )

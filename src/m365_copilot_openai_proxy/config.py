@@ -215,7 +215,7 @@ class Settings(BaseSettings):
         )
 
     access_token: str = Field(default="", alias=ACCESS_TOKEN_ENV_KEY)
-    time_zone: str = Field(default="Asia/Tokyo")
+    time_zone: str = Field(default="America/Toronto")
     model_alias: str = Field(default="m365-copilot")
     # True -> agent=work (enterprise grounding); False -> agent=web (no work grounding).
     # Coding agents (OpenCode) usually want False so Copilot doesn't pull enterprise files.

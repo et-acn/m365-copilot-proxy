@@ -18,7 +18,7 @@ def load_substrate_config() -> dict[str, Any]:
     """
     configured = Settings().substrate_config_path
     if configured:
-        text = Path(configured).read_text(encoding="utf-8")
+        text = Path(configured).expanduser().read_text(encoding="utf-8")
     else:
         packaged = resources.files(__package__).joinpath("substrate.json")
         dev_config = Path(__file__).parents[2] / "config" / "substrate.json"

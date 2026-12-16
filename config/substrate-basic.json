@@ -2,9 +2,9 @@
   "ws_base": "wss://substrate.office.com/m365Copilot/Chathub",
   "upload_url": "https://substrate.office.com/m365Copilot/UploadFile",
   "origin": "https://copilot.cloud.microsoft",
-  "default_tone": "Claude_Opus",
-  "model_to_tone": {
-    "m365-copilot": "Claude_Opus",
+    "default_tone": "Magic",
+    "model_to_tone": {
+    "m365-copilot": "Magic",
     "m365-auto": "Magic",
     "m365-opus": "Claude_Opus",
     "m365-claude": "Claude_Opus",
@@ -133,9 +133,9 @@
     "source": "officeweb",
     "product": "Office",
     "agent_host": "Bizchat.FullScreen",
-    "license_type": "Premium",
+    "license_type": "Starter",
     "is_edu": "false",
-    "scenario": "officeweb",
+    "scenario": "OfficeWebIncludedCopilot",
     "locale": "en-us",
     "entity_annotation_types": [
       "People",
