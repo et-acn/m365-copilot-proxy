@@ -27,4 +27,5 @@ if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
 }
 
 uv sync
+$env:PYTHONUTF8 = "1"
 uv run copilot-openai-proxy @args

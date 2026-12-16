@@ -1,11 +1,11 @@
 {
   "ws_base": "wss://substrate.office.com/m365Copilot/Chathub",
   "upload_url": "https://substrate.office.com/m365Copilot/UploadFile",
-  "origin": "https://m365.cloud.microsoft",
+  "origin": "https://copilot.cloud.microsoft",
   "default_tone": "Claude_Opus",
   "model_to_tone": {
     "m365-copilot": "Claude_Opus",
-    "m365-auto": "Claude_Opus",
+    "m365-auto": "Magic",
     "m365-opus": "Claude_Opus",
     "m365-claude": "Claude_Opus",
     "m365-gpt": "Gpt_5_5_Chat",

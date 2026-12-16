@@ -6,5 +6,8 @@ Smart App Control — pulled source files carry no Mark-of-the-Web, so the inter
 
 from .cli import main
 
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
+
 if __name__ == "__main__":
     main()

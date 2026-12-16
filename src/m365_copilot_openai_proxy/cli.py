@@ -176,7 +176,7 @@ def _find_m365_page(tabs: list[dict]) -> dict | None:
             tab
             for tab in tabs
             if tab.get("type") == "page"
-            and tab.get("url", "").startswith("https://m365.cloud.microsoft/")
+            and tab.get("url", "").startswith("https://copilot.cloud.microsoft/")
         ),
         None,
     )
@@ -407,7 +407,7 @@ def _mint_substrate(
         resp = httpx.post(
             f"https://login.microsoftonline.com/{tenant}/oauth2/v2.0/token",
             data=body,
-            headers={"Origin": "https://m365.cloud.microsoft"},
+            headers={"Origin": "https://copilot.cloud.microsoft"},
             timeout=20,
         )
         j = resp.json()
@@ -856,7 +856,7 @@ async def _cdp_reload_m365(ws_url: str) -> None:
                 {
                     "id": 1,
                     "method": "Page.navigate",
-                    "params": {"url": "https://m365.cloud.microsoft/chat"},
+                    "params": {"url": "https://copilot.cloud.microsoft/chat"},
                 }
             )
         )
@@ -909,7 +909,7 @@ def _launch_debug_edge(cdp_port: int) -> None:
         ]
         if headless:
             argv.append("--headless")
-        argv.append("https://m365.cloud.microsoft/chat")
+        argv.append("https://copilot.cloud.microsoft/chat")
     else:
         argv = [
             edge_path,
@@ -921,7 +921,7 @@ def _launch_debug_edge(cdp_port: int) -> None:
             # Invisible refresh — works only if the profile is already signed in and the tenant
             # does not require interactive WAM re-auth. First sign-in must be done non-headless.
             argv += ["--headless=new", "--disable-gpu"]
-        argv.append("https://m365.cloud.microsoft/chat")
+        argv.append("https://copilot.cloud.microsoft/chat")
 
     # Detach from this process's job object so Edge/Firefox survives when the launcher exits / serve restarts.
     # NOTE: launched VISIBLE (not minimized) — the substrate token is captured from the page's
